@@ -12,6 +12,7 @@ Custom apps built for the **CMF Watch Pro 2** using [`cmf-watch-sdk`](https://gi
 | **Dottybird** | `releases/dottybird.wp2app` | <img src="screenshots/dottybird.png" width="140"/> | Pure-black dot-matrix Flappy Bird with persistent high score, haptics, and square widget |
 | **Notes** | `releases/notes.wp2app` | <img src="screenshots/notes.png" width="140"/> | Android Material You note taker & reader with Title + Body, QWERTY keyboard, 2-tap delete, persistent storage, and square widget |
 | **Glyph Hue** | `releases/glyph-hue.wp2app` | <img src="screenshots/glyph-hue.png" width="140"/> | Launch menu with **Full RGB** and **Glyph Cubes** (6×6 color grid), 5:1 crown hue cycling, Rainbow/Single toggle, and square widget |
+| **Dot Face** | `releases/dot-face.wp2app` | <img src="screenshots/dot-face.png" width="140"/> | Minimalist all-dot watch face (`PAGE` + `WIDGET`) with big time, live seconds, crisp 5×5 `%` battery, HR, steps, date, day, and distance |
 
 ## Install
 

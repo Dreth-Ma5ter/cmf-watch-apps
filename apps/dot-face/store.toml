@@ -1,0 +1,4 @@
+name = "Dot Face"
+summary = "Minimalist all-dot watch face with live seconds, battery %, HR, steps, date & distance"
+version = "0.1.0"
+author = "community"
