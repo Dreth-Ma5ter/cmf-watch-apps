@@ -1,0 +1,4 @@
+name = "Notes"
+summary = "Modern note taker with titles, body editor, on-watch keyboard, and delete"
+version = "0.1.1"
+author = "community"

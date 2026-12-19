@@ -1,0 +1,4 @@
+name = "Dot Tic-Tac-Toe Duo"
+summary = "Nothing dot-matrix Tic-Tac-Toe with Vs Bot and 2-Player pass-and-play modes"
+version = "0.1.0"
+author = "community"

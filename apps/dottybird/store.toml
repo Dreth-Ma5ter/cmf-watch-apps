@@ -1,0 +1,4 @@
+name = "Dottybird"
+summary = "Pure-black Nothing dot-matrix Flappy Bird with haptics, high score, and a widget"
+version = "0.1.0"
+author = "community"

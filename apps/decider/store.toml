@@ -1,0 +1,4 @@
+name = "Decider"
+summary = "Spin & Decide with a dot-matrix options menu and custom lower/upper bound RNG"
+version = "0.1.3"
+author = "community"
